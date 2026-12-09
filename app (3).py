@@ -16,8 +16,8 @@ st.write("Explore the cleaned bookings, customers, and payments datasets.")
 # -------------------- Load cleaned datasets --------------------
 folder = Path(__file__).parent
 
-bookings_file = folder / "bookings_cleaned (1).csv"
-customers_file = folder / "customers_cleaned (1).csv"
+bookings_file = folder / "bookings_cleaned.csv"
+customers_file = folder / "customers_cleaned.csv"
 payments_file = folder / "payments_cleaned.csv"
 
 try:
